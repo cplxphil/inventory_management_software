@@ -1,0 +1,19 @@
+Tree Item: unique_name=book , parent_node=NULL , children_list=[nonfiction , fiction , poetry]
+Tree Item: unique_name=nonfiction , parent_node=book , children_list=[economics , biography , how_to]
+Tree Item: unique_name=fiction , parent_node=book , children_list=[science_fiction , fantasy , horror , thriller , literary]
+Tree Item: unique_name=poetry , parent_node=book , children_list=[transcendentalist , free_verse , limericks]
+Tree Item: unique_name=biography , parent_node=nonfiction , children_list=[autobiography , historical]
+Tree Item: unique_name=economics , parent_node=nonfiction , children_list=NULL
+Tree Item: unique_name=how_to , parent_node=nonfiction , children_list=NULL
+Tree Item: unique_name=science_fiction , parent_node=fiction , children_list=NULL
+Tree Item: unique_name=fantasy , parent_node=fiction , children_list=NULL
+Tree Item: unique_name=horror , parent_node=fiction , children_list=NULL
+Tree Item: unique_name=suspense , parent_node=fiction , children_list=NULL
+Tree Item: unique_name=literary , parent_node=fiction , children_list=NULL
+Tree Item: unique_name=transcendentalist , parent_node=poetry , children_list=NULL
+Tree Item: unique_name=free_verse , parent_node=poetry , children_list=NULL
+Tree Item: unique_name=limericks , parent_node=poetry , children_list=NULL
+Tree Item: unique_name=autobiography , parent_node=biography , children_list=NULL
+Tree Item: unique_name=historical , parent_node=biography , children_list=NULL
+Mutually Exclusive List Rule: nonfiction , fiction , poetry
+Mutually Exclusive List Rule: economics , biography , how_to
