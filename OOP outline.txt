@@ -1,0 +1,89 @@
+
+08-14-2026
+
+11:35 a.m.
+
+If I had to re-start my Python script and re-do the project in a more efficient and object-oriented way, here is C++-style code for how I would do the structs and a few of the functions.
+
+In general, to code optimally, it's a good idea to replace *complicated and messy tasks* in software programming with *a lean, organized outline of all of the structs and functions* that you will need to code.
+
+Sometimes, you can code "via discovery," where you create a discardable first draft of your program.  Then, you can look at it, and basically toss it out...you can look at what unforeseen complications you ran across while generating the initial code, and, you can re-do the whole program from scratch using a more well-informed outline of your object-oriented structs/functions and classes.
+
+
+
+
+
+
+
+List of structs:
+
+struct Menu
+{
+	string prompt;
+	vector <MenuItem> allChoices;
+
+	void displayMenu();
+}
+
+struct MenuItem
+{
+	string displayedName;
+	int function_id;
+}
+
+
+struct Tree
+{
+	TreeItem parentTreeNode;
+	TreeItem currentTreeNode;
+	vector <TreeItem> childTreeNodes;
+
+}
+
+struct TreeItem
+{
+	string itemName;
+	int function_id;
+}
+
+
+bool menuFunction(int function_id)		// call each function when selected
+{						//	from the menu
+	switch (function_id)
+	{
+		case 1:
+			return function1();
+			break;
+		... etc.
+		default:
+			cout << "Error, invalid function id."
+			exit(1);
+	}
+}
+
+
+
+
+
+
+void outputToFile(string filename, vector <string> allLines)
+{
+
+
+}
+
+
+
+Tree readTreeFromFile(string filename)
+{
+
+}
+
+
+vector <string> readAllDataFromFile(string filename)
+{
+
+}
+
+
+
